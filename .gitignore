@@ -1,0 +1,17 @@
+
+# Python virtual environment
+.venv/
+
+# Visual Studio files
+.vs/
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# Local database and test data
+networks/messages.db
+
+# Backup file
+networks/main_backup.py
+
